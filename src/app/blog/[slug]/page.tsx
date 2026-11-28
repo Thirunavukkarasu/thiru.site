@@ -4,17 +4,19 @@ import { notFound } from "next/navigation";
 import { unstable_noStore as noStore } from "next/cache";
 import Link from "next/link";
 import Image from "next/image";
-import { kv } from "@vercel/kv";
 
 import { getBlogPosts } from "@/app/db/blog";
 import { CustomMDX } from "@/components/mdx";
 import { ArrowIcon } from "@/components/icons";
-import ViewCounter from "@/app/view-counter";
+import ViewCounter, { incrementViews } from "@/app/view-counter";
+
+type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({
   params,
-}: any): Promise<Metadata | undefined> {
-  let post = getBlogPosts().find((post) => post.slug === params.slug);
+}: Props): Promise<Metadata | undefined> {
+  const { slug } = await params;
+  let post = getBlogPosts().find((post) => post.slug === slug);
   if (!post) {
     return;
   }
@@ -85,15 +87,15 @@ function formatDate(date: string) {
   }
 }
 
-export default async function Blog({ params }: any) {
-  let post = getBlogPosts().find((post) => post.slug === params.slug);
+export default async function Blog({ params }: Props) {
+  const { slug } = await params;
+  let post = getBlogPosts().find((post) => post.slug === slug);
 
   if (!post) {
     notFound();
   }
 
-  //Note: Using Vercel KV Increment view counter slug value by One
-  await kv.incr(post.slug);
+  await incrementViews(post.slug);
 
   return (
     <section>

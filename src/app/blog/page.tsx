@@ -78,55 +78,55 @@ export default async function BlogPage() {
 
       <ul className="simple-list">
         <li>
-          <a href="/blog/migrated/non-access-modifiers-java">
+          <Link href="/blog/migrated/non-access-modifiers-java">
             🏗️ Non-Access Modifiers in Java
-          </a>
+          </Link>
           <span className="text-muted-foreground ml-2">June 29, 2014</span>
         </li>
         <li>
-          <a href="/blog/migrated/host-website-nodejs">
+          <Link href="/blog/migrated/host-website-nodejs">
             🚀 How to Host Website Using Node.js
-          </a>
+          </Link>
           <span className="text-muted-foreground ml-2">June 29, 2014</span>
         </li>
         <li>
-          <a href="/blog/migrated/phantomjs-screenshot-automation">
+          <Link href="/blog/migrated/phantomjs-screenshot-automation">
             📸 PhantomJS Screenshot Automation
-          </a>
+          </Link>
           <span className="text-muted-foreground ml-2">June 29, 2014</span>
         </li>
         <li>
-          <a href="/blog/migrated/ksar-monthly-report">
+          <Link href="/blog/migrated/ksar-monthly-report">
             📊 KSAR Monthly Report Automation
-          </a>
+          </Link>
           <span className="text-muted-foreground ml-2">June 29, 2014</span>
         </li>
         <li>
-          <a href="/blog/migrated/sar-background">
+          <Link href="/blog/migrated/sar-background">
             🔧 Little Background About SAR
-          </a>
+          </Link>
           <span className="text-muted-foreground ml-2">June 29, 2014</span>
         </li>
         <li>
-          <a href="/blog/migrated/highcharts-dashboard">
+          <Link href="/blog/migrated/highcharts-dashboard">
             📊 HighCharts Dashboard Development
-          </a>
+          </Link>
           <span className="text-muted-foreground ml-2">June 29, 2014</span>
         </li>
         <li>
-          <a href="/blog/migrated/apache-weblogic-integration">
+          <Link href="/blog/migrated/apache-weblogic-integration">
             🔗 Apache WebLogic Integration
-          </a>
+          </Link>
           <span className="text-muted-foreground ml-2">January 19, 2014</span>
         </li>
         <li>
-          <a href="/blog/migrated/maven-hudson-build">
+          <Link href="/blog/migrated/maven-hudson-build">
             ⚙️ Maven Hudson Build Jobs
-          </a>
+          </Link>
           <span className="text-muted-foreground ml-2">December 20, 2013</span>
         </li>
         <li>
-          <a href="/blog/migrated/maven-ear-file">📦 Maven EAR File Creation</a>
+          <Link href="/blog/migrated/maven-ear-file">📦 Maven EAR File Creation</Link>
           <span className="text-muted-foreground ml-2">December 20, 2013</span>
         </li>
       </ul>

@@ -121,7 +121,7 @@ export default function Home() {
       </p>
 
       <p>
-        <a href="/about">Learn more about my background →</a>
+        <Link href="/about">Learn more about my background →</Link>
       </p>
 
       <h2>Some things I've worked on</h2>
@@ -307,19 +307,19 @@ export default function Home() {
 
       <ul className="simple-list">
         <li>
-          <a href="/blog/how-to-implement-team-collobration-in-sass-application">
+          <Link href="/blog/how-to-implement-team-collobration-in-sass-application">
             How to Implement Team Collaboration in SaaS Applications
-          </a>
+          </Link>
         </li>
         <li>
-          <a href="/blog/how-to-load-env-in-monorepos">
+          <Link href="/blog/how-to-load-env-in-monorepos">
             How to Load Environment Variables in Monorepos
-          </a>
+          </Link>
         </li>
       </ul>
 
       <p>
-        <a href="/blog">View all posts →</a>
+        <Link href="/blog">View all posts →</Link>
       </p>
     </div>
   );
