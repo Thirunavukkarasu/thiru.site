@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Business Domains - Enterprise Systems & Architecture",
   description:
-    "Explore the business domains I've worked in over 13+ years: Loan Management Systems (LMS), Order Management Systems (OMS), Warehouse Management Systems (WMS), Sales OS & Marketing OS, Finance Management Systems (FMS), and Data Engineering & Headless BI.",
+    "Explore the business domains I've worked in over 15 years: Loan Management Systems (LMS), Order Management Systems (OMS), Warehouse Management Systems (WMS), Sales OS & Marketing OS, Finance Management Systems (FMS), and Data Engineering & Headless BI.",
   keywords: [
     "Loan Management Systems",
     "LMS",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Business Domains - Enterprise Systems & Architecture",
     description:
-      "Explore the business domains I've worked in over 13+ years: Loan Management Systems, Order Management Systems, Warehouse Management Systems, Sales OS & Marketing OS, Finance Management Systems, and Data Engineering & Headless BI.",
+      "Explore the business domains I've worked in over 15 years: Loan Management Systems, Order Management Systems, Warehouse Management Systems, Sales OS & Marketing OS, Finance Management Systems, and Data Engineering & Headless BI.",
     url: "https://thiru.site/domains",
     siteName: "Thirunavukkarasu Muthusamy",
     locale: "en_US",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Business Domains - Enterprise Systems & Architecture",
     description:
-      "Explore the business domains I've worked in over 13+ years: Loan Management Systems, Order Management Systems, Warehouse Management Systems, Sales OS & Marketing OS, Finance Management Systems, and Data Engineering & Headless BI.",
+      "Explore the business domains I've worked in over 15 years: Loan Management Systems, Order Management Systems, Warehouse Management Systems, Sales OS & Marketing OS, Finance Management Systems, and Data Engineering & Headless BI.",
   },
   alternates: {
     canonical: "https://thiru.site/domains",

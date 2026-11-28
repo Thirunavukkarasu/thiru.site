@@ -113,7 +113,8 @@ export default async function Blog({ params }: Props) {
             url: `https://thiru.site/blog/${post.slug}`,
             author: {
               "@type": "Person",
-              name: "Lee Robinson",
+              name: "Thirunavukkarasu Muthusamy",
+              url: "https://thiru.site",
             },
           }),
         }}
