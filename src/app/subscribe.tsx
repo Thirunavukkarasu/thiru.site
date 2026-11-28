@@ -12,7 +12,7 @@ export default function Subscribe() {
           Subscribe to my newsletter
         </h2>
         <p className="text-base tracking-wider">
-          Get emails about SaSS development, javascript, frameworks and
+          Get emails about SaaS development, javascript, frameworks and
           leadership to your inbox.
         </p>
       </div>
@@ -21,7 +21,7 @@ export default function Subscribe() {
         method="post"
         target="popupwindow"
         onSubmit={onClickSubmit}
-        className="embeddable-buttondown-form"
+        className="embeddable-buttondown-form flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5"
       >
         <label htmlFor="bd-email" className="sr-only">
           Enter your email
@@ -30,15 +30,16 @@ export default function Subscribe() {
           type="email"
           name="email"
           id="bd-email"
-          className="w-96 rounded-lg border px-5 py-3"
+          placeholder="you@example.com"
+          className="w-full max-w-sm rounded-lg border px-5 py-3"
         />
         <input
           type="submit"
           value="Subscribe Now"
-          className="ml-5 cursor-pointer bg-zinc-900 text-white rounded-lg px-5 py-3 tracking-wider"
+          className="w-full cursor-pointer rounded-lg bg-zinc-900 px-5 py-3 text-white tracking-wider sm:w-auto"
         />
       </form>
-      <p>10 Subscribers - No Spam</p>
+      <p>No spam.</p>
     </section>
   );
 }
