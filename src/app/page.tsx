@@ -307,7 +307,7 @@ export default function Home() {
 
       <ul className="simple-list">
         <li>
-          <Link href="/blog/how-to-implement-team-collobration-in-sass-application">
+          <Link href="/blog/how-to-implement-team-collaboration-in-saas-application">
             How to Implement Team Collaboration in SaaS Applications
           </Link>
         </li>

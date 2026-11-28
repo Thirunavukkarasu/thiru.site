@@ -3,6 +3,15 @@ import withMDX from "@next/mdx";
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   pageExtensions: ["js", "jsx", "ts", "tsx", "md", "mdx"],
+  async redirects() {
+    return [
+      {
+        source: "/blog/how-to-implement-team-collobration-in-sass-application",
+        destination: "/blog/how-to-implement-team-collaboration-in-saas-application",
+        permanent: true,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {
