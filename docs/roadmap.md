@@ -19,15 +19,13 @@ copy.
 
 ## Next steps
 
-Updated 28 Nov 2026, after #4 merged (#16).
+Updated 28 Nov 2026, after #4 (#16) and #11 (#19) merged.
 
 **Claude, in this order:**
 
-1. #11 Housekeeping: README, `.env.example`, `CLAUDE.md` (so every later
-   session starts with the rules).
-2. #7 Custom 404 page.
-3. #10 Fix the newsletter block.
-4. #5 View counter, once you decide keep or drop.
+1. #7 Custom 404 page.
+2. #10 Fix the newsletter block.
+3. #5 View counter, once you decide keep or drop.
 
 **You, any time (no code needed):**
 
@@ -80,7 +78,7 @@ Nothing else should land until the build is trustworthy.
 - [ ] No stub or placeholder pages are publicly reachable (#6, #7)
 - [ ] Google Search Console verifies the site and accepts the sitemap (#8)
 - [ ] Bio, role and experience are current everywhere (#9)
-- [ ] The repo explains itself: README, `.env.example`, `CLAUDE.md` (#11)
+- [x] The repo explains itself: README, `.env.example`, `CLAUDE.md` (#11, merged in #19)
 
 **Issues:**
 
@@ -93,11 +91,11 @@ Nothing else should land until the build is trustworthy.
 | 2.5 | #8 Verify in Google Search Console; remove placeholder verification codes | You + Claude | S | — |
 | 2.6 | #9 Update bio, role and experience across the site | You give facts, Claude edits | S | — |
 | 2.7 | #10 Fix the newsletter block: fake count, typo, mobile overflow | Claude | S | — |
-| 2.8 | #11 Housekeeping: README, `.env.example`, `CLAUDE.md`, empty folders | Claude | S | — |
+| 2.8 | ~~#11 Housekeeping: README, `.env.example`, `CLAUDE.md`, empty folders~~ (done, #19) | Claude | S | — |
 
 Suggested order: see **Next steps** above.
 
-Also decide: PR #3 ("Update README.md", from 2022) is still open. Merge it or
+Still open from #11: PR #3 ("Update README.md", from 2022) is still open. Merge it or
 close it as part of #11.
 
 **Not in this phase:** new pages, redesign, new posts.
