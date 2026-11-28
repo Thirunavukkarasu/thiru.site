@@ -50,8 +50,15 @@ render under `pnpm start`.
 
 - `src/app/` pages; `src/components/` shared UI; `src/lib/` helpers.
 - `content/*.mdx` blog posts (front matter: `title`, `publishedAt`, `summary`,
-  optional `image`), read by `src/app/db/blog.ts`, rendered at `/blog/[slug]`.
-- `src/app/blog/migrated/` nine older posts as TSX pages (moving to MDX: #12).
+  optional `image` under `/images/posts/`), read by `src/app/db/blog.ts`,
+  rendered at `/writing/[slug]`.
+- `src/app/writing/migrated/` nine older posts as TSX pages (moving to MDX: #12).
+- `src/app/work/` case studies and domain pages. Old `/blog` and `/domains`
+  URLs redirect in `next.config.mjs`.
+- Navbar: Home · Work · Writing · About. Secondary pages (Uses, later Books and
+  Quotes) go in `src/components/footer.tsx`, not the navbar.
+- Don't put images under `public/blog/` or `public/domains/`: redirects run
+  before static files, so those paths would redirect.
 - Styles: `src/app/globals.css` only. Tailwind v4 theme is in `@theme` there;
   there is no `tailwind.config.*`. `prose` is hand-written CSS, not the
   typography plugin.

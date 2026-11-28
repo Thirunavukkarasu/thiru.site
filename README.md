@@ -37,12 +37,12 @@ Add an `.mdx` file to `content/` with front matter:
 ---
 title: "Post title"
 publishedAt: "2026-11-28"
-summary: "One line for the blog list and search results."
-image: "/blog/optional-cover.png"
+summary: "One line for the Writing list and search results."
+image: "/images/posts/optional-cover.png"
 ---
 ```
 
-The file name becomes the URL: `content/my-post.mdx` is served at `/blog/my-post`.
+The file name becomes the URL: `content/my-post.mdx` is served at `/writing/my-post`.
 
 ## Vercel
 

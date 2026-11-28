@@ -33,13 +33,13 @@ module.exports = {
       changefreq = "yearly";
     }
     // Blog pages get high priority (but not migrated ones)
-    else if (path.startsWith("/blog")) {
+    else if (path.startsWith("/writing")) {
       priority = 0.9;
       changefreq = "weekly";
     }
 
     // Domain pages get medium-high priority
-    else if (path.startsWith("/domains")) {
+    else if (path.startsWith("/work")) {
       priority = 0.8;
       changefreq = "monthly";
     }

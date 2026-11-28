@@ -328,19 +328,19 @@ export default function Home() {
 
       <ul className="simple-list">
         <li>
-          <Link href="/blog/how-to-implement-team-collobration-in-sass-application">
+          <Link href="/writing/how-to-implement-team-collobration-in-sass-application">
             How to Implement Team Collaboration in SaaS Applications
           </Link>
         </li>
         <li>
-          <Link href="/blog/how-to-load-env-in-monorepos">
+          <Link href="/writing/how-to-load-env-in-monorepos">
             How to Load Environment Variables in Monorepos
           </Link>
         </li>
       </ul>
 
       <p>
-        <Link href="/blog">View all posts →</Link>
+        <Link href="/writing">View all posts →</Link>
       </p>
     </div>
   );
