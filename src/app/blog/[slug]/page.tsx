@@ -8,7 +8,6 @@ import Image from "next/image";
 import { getBlogPosts } from "@/app/db/blog";
 import { CustomMDX } from "@/components/mdx";
 import { ArrowIcon } from "@/components/icons";
-import ViewCounter, { incrementViews } from "@/app/view-counter";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -95,8 +94,6 @@ export default async function Blog({ params }: Props) {
     notFound();
   }
 
-  await incrementViews(post.slug);
-
   return (
     <section>
       <script
@@ -116,7 +113,8 @@ export default async function Blog({ params }: Props) {
             url: `https://thiru.site/blog/${post.slug}`,
             author: {
               "@type": "Person",
-              name: "Lee Robinson",
+              name: "Thirunavukkarasu Muthusamy",
+              url: "https://thiru.site",
             },
           }),
         }}
@@ -130,8 +128,6 @@ export default async function Blog({ params }: Props) {
             {formatDate(post.metadata.publishedAt)}
           </p>
         </Suspense>
-
-        <ViewCounter slug={post.slug} />
       </div>
       {post.metadata.image && (
         <Image

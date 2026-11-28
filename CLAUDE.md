@@ -27,8 +27,8 @@ Vercel. Package manager: pnpm. Node 20.9+.
 
 ## Workflow
 
-- Branch per issue (`chore/11-housekeeping`, `feat/7-not-found`), PR into
-  `main` with `Closes #n`, and the PR added to the phase milestone.
+- Small issues go together in one branch and PR (one `Closes #n` line per
+  issue); give a size:M+ issue its own PR. Add the PR to the phase milestone.
 - `main` requires an approving review, which the owner can't give on their own
   PRs; Thiru merges with an admin override. Never push straight to `main`.
 - Pushes to `main` deploy to production on Vercel; branches get previews.
@@ -59,7 +59,7 @@ render under `pnpm start`.
 ## Gotchas
 
 - Next 15+: `params` is a Promise. Type it and `await` it; `any` hides the bug.
-- The view counter (`src/app/view-counter.tsx`) is optional: no retries, and it
-  renders nothing when the KV store is unset or unreachable. Keep it that way
-  so a dead store can't take posts down again (#5).
+- There is no database. The KV view counter was removed (#5) after its dead
+  store took posts down; Vercel Analytics covers visits. Don't add a runtime
+  dependency that can fail a page render.
 - Env vars are optional; see `.env.example`. Never commit `.env*.local`.

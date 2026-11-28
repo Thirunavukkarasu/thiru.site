@@ -10,16 +10,15 @@ import "./code-highlight.css";
 export const metadata: Metadata = {
   manifest: "/manifest.json",
   title: {
-    default: "Thirunavukkarasu Muthusamy - Engineering Director & Architect",
+    default: "Thirunavukkarasu Muthusamy - Engineering Leader",
     template: "%s | Thirunavukkarasu Muthusamy",
   },
   description:
-    "Engineering Director & Architect at Kalvium with 13+ years of experience in engineering leadership, system architecture, and building scalable technology teams. Fullstack developer focused on developer experience and product development.",
+    "Engineering leader in Bengaluru with 15 years of building engineering teams and the systems businesses run on: lending, order and warehouse management, learning platforms and data.",
   keywords: [
     "Thirunavukkarasu Muthusamy",
-    "Engineering Director",
-    "Engineering Architect",
-    "Kalvium",
+    "Engineering Leader",
+    "Head of Engineering",
     "Engineering Leadership",
     "System Architecture",
     "Fullstack Developer",
@@ -55,9 +54,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://thiru.site",
-    title: "Thirunavukkarasu Muthusamy - Engineering Director & Architect",
+    title: "Thirunavukkarasu Muthusamy - Engineering Leader",
     description:
-      "Engineering Director & Architect at Kalvium with 13+ years of experience in engineering leadership, system architecture, and building scalable technology teams.",
+      "Engineering leader in Bengaluru with 15 years of building engineering teams and the systems businesses run on: lending, order and warehouse management, learning platforms and data.",
     siteName: "Thirunavukkarasu Muthusamy",
     images: [
       {
@@ -70,11 +69,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Thirunavukkarasu Muthusamy - Engineering Director & Architect",
+    title: "Thirunavukkarasu Muthusamy - Engineering Leader",
     description:
-      "Engineering Director & Architect at Kalvium with 13+ years of experience in engineering leadership and system architecture.",
+      "Engineering leader with 15 years of building engineering teams and the systems businesses run on.",
     images: ["https://avatars.githubusercontent.com/u/3192747?v=4"],
-    creator: "@thirunavukkarasu",
+    creator: "@thiru_saa",
   },
   robots: {
     index: true,
