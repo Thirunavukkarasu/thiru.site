@@ -285,3 +285,30 @@ a:hover {
 .simple-list a:hover {
   text-decoration: underline;
 }
+
+/* Scroll reveal: items start hidden only once JavaScript has armed the
+   container, so the content is always visible without JS. */
+.reveal[data-armed="true"] > .reveal-item {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal[data-visible="true"] > .reveal-item {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item {
+    transition: none !important;
+  }
+}
+
+/* Widgets inside prose (chips, diagrams) opt out of prose list styles. */
+.prose .not-prose ul,
+.prose .not-prose li {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}

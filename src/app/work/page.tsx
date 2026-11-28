@@ -50,6 +50,20 @@ export const metadata: Metadata = {
 export default function Work() {
   return (
     <div className="prose prose-neutral dark:prose-invert">
+      <h2>Case studies</h2>
+      <ul className="simple-list">
+        <li>
+          <Link href="/work/loan-aggregator-platform">
+            BYJU&apos;S Loan Aggregator Platform
+          </Link>
+          <span className="text-muted-foreground ml-2">
+            from loan application to the last EMI, across several lenders
+          </span>
+        </li>
+      </ul>
+
+      <h2>Domains</h2>
+
       <div className="my-8 p-4 bg-black text-green-400 font-mono text-sm border border-gray-600 rounded">
         <div className="mb-2">
           <span className="text-yellow-400">$</span> whoami
