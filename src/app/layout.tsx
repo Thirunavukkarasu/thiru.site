@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     description:
       "Engineering leader with 15 years of building engineering teams and the systems businesses run on.",
     images: ["https://avatars.githubusercontent.com/u/3192747?v=4"],
-    creator: "@thirunavukkarasu",
+    creator: "@thiru_saa",
   },
   robots: {
     index: true,

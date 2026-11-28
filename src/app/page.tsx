@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     description:
       "Engineering leader with 15 years of building engineering teams and the systems businesses run on.",
     images: ["https://avatars.githubusercontent.com/u/3192747?v=4"],
-    creator: "@thirunavukkarasu",
+    creator: "@thiru_saa",
   },
   alternates: {
     canonical: "https://thiru.site",
@@ -71,6 +71,7 @@ export default function Home() {
     sameAs: [
       "https://github.com/Thirunavukkarasu",
       "https://www.linkedin.com/in/thirunavukkarasu-m/",
+      "https://x.com/thiru_saa",
     ],
     knowsAbout: [
       "Engineering Leadership",
