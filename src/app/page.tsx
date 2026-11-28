@@ -4,13 +4,12 @@ import type { Metadata } from "next";
 import SocialLinks from "./social-links";
 
 export const metadata: Metadata = {
-  title: "Thirunavukkarasu Muthusamy - Engineering Director & Architect",
+  title: "Thirunavukkarasu Muthusamy - Engineering Leader",
   description:
-    "Engineering Director & Architect at Kalvium with 13+ years of experience in engineering leadership, system architecture, and building scalable technology teams. Fullstack developer focused on developer experience and product development.",
+    "Engineering leader in Bengaluru with 15 years of building engineering teams and the systems businesses run on: lending, order and warehouse management, learning platforms and data.",
   keywords: [
-    "Engineering Director",
-    "Engineering Architect",
-    "Kalvium",
+    "Engineering Leader",
+    "Head of Engineering",
     "Engineering Leadership",
     "System Architecture",
     "Fullstack Developer",
@@ -26,9 +25,9 @@ export const metadata: Metadata = {
     "Formzillion",
   ],
   openGraph: {
-    title: "Thirunavukkarasu Muthusamy - Engineering Director & Architect",
+    title: "Thirunavukkarasu Muthusamy - Engineering Leader",
     description:
-      "Engineering Director & Architect at Kalvium with 13+ years of experience in engineering leadership, system architecture, and building scalable technology teams.",
+      "Engineering leader in Bengaluru with 15 years of building engineering teams and the systems businesses run on: lending, order and warehouse management, learning platforms and data.",
     url: "https://thiru.site",
     siteName: "Thirunavukkarasu Muthusamy",
     images: [
@@ -44,11 +43,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Thirunavukkarasu Muthusamy - Engineering Director & Architect",
+    title: "Thirunavukkarasu Muthusamy - Engineering Leader",
     description:
-      "Engineering Director & Architect at Kalvium with 13+ years of experience in engineering leadership and system architecture.",
+      "Engineering leader with 15 years of building engineering teams and the systems businesses run on.",
     images: ["https://avatars.githubusercontent.com/u/3192747?v=4"],
-    creator: "@thirunavukkarasu",
+    creator: "@thiru_saa",
   },
   alternates: {
     canonical: "https://thiru.site",
@@ -60,18 +59,19 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Thirunavukkarasu Muthusamy",
-    jobTitle: "Engineering Director & Architect",
-    worksFor: {
-      "@type": "Organization",
-      name: "Kalvium",
+    jobTitle: "Engineering Leader",
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Anna University",
     },
     description:
-      "Engineering Director & Architect at Kalvium with 13+ years of experience in engineering leadership, system architecture, and building scalable technology teams.",
+      "Engineering leader in Bengaluru with 15 years of building engineering teams and the systems businesses run on: lending, order and warehouse management, learning platforms and data.",
     url: "https://thiru.site",
     image: "https://avatars.githubusercontent.com/u/3192747?v=4",
     sameAs: [
       "https://github.com/Thirunavukkarasu",
-      "https://linkedin.com/in/thirunavukkarasu",
+      "https://www.linkedin.com/in/thirunavukkarasu-m/",
+      "https://x.com/thiru_saa",
     ],
     knowsAbout: [
       "Engineering Leadership",
@@ -82,15 +82,16 @@ export default function Home() {
       "Product Development",
       "B2B Products",
       "EdTech",
-      "Java",
-      "Node.js",
-      "System Administration",
+      "FinTech",
+      "E-commerce",
+      "Data Engineering",
+      "Applied AI",
     ],
     hasOccupation: {
       "@type": "Occupation",
-      name: "Engineering Director",
+      name: "Engineering Leader",
       description:
-        "Leading engineering teams and scaling technology operations",
+        "Building engineering teams and the platforms businesses run on",
     },
   };
 
@@ -113,34 +114,54 @@ export default function Home() {
       </div>
 
       <p>
-        Hi there! I'm a fullstack developer who's spent the last 13+ years
-        building products and scaling technology teams. I actively code and
-        focus on setting up codebases and developer experience for my
-        engineering team. I write about engineering leadership, team building,
-        and the occasional tech rabbit hole I fall into.
+        Hi, I'm Thiru, an engineering leader in Bengaluru. For 15 years
+        I've built engineering teams and the systems businesses run on:
+        lending, order and warehouse management, learning platforms, and data
+        stacks.
+      </p>
+
+      <p>
+        At BYJU's I grew the Business Technology team from 4 to 400+
+        engineers, mostly college hires who learned with us. 25+ of them
+        became tech leads and managers. Since then I've helped smaller teams
+        at Mantys, Kalvium and Eternz get unstuck: simpler architecture, real
+        CI/CD, and fullstack teams that ship every week.
+      </p>
+
+      <p>
+        I still code, and I write about engineering leadership, team building
+        and the occasional rabbit hole.
       </p>
 
       <p>
         <Link href="/about">Learn more about my background →</Link>
       </p>
 
-      <h2>Some things I've worked on</h2>
+      <h2>Some things I've built</h2>
 
       <ul>
-        <li>Building B2B products that solve real business problems</li>
-        <li>Leading engineering teams and scaling technology operations</li>
-        <li>Mentoring developers and building strong engineering cultures</li>
-        <li>Architecting systems that handle complex business logic</li>
-        <li>Contributing to edtech platforms that impact student learning</li>
-        <li>Setting up developer experience and codebase infrastructure</li>
-        <li>Delivering quality products under tight deadlines</li>
-        <li>Creating scalable solutions for growing businesses</li>
         <li>
-          Building open-source products like{" "}
+          A loan platform at BYJU's that ran the whole loan lifecycle, from
+          application to EMI collection, with six lenders
+        </li>
+        <li>
+          Order and warehouse systems at BYJU's, with real-time inventory
+          across warehouses
+        </li>
+        <li>
+          AI grading at Kalvium: LLM scoring of written, coding, audio and
+          video answers across 15+ universities
+        </li>
+        <li>Visual search at Eternz that lifted conversion by 25%</li>
+        <li>
+          A lean modern data stack that took finance reporting from 3 days to
+          3 hours
+        </li>
+        <li>
           <a href="https://formzillion.com/" target="_blank" rel="noopener">
             Formzillion
-          </a>{" "}
-          that launched successfully on Product Hunt
+          </a>
+          , an open-source form platform that launched on Product Hunt
         </li>
       </ul>
 
