@@ -1,55 +1,61 @@
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fthirunavukkarasu%2Fthiru.site)
-
 # thiru.site
 
-- **Framework**: [Next.js](https://nextjs.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com)
-- **Deployment**: [Vercel](https://vercel.com)
+Thiru's personal website: who I am, the domains I've built systems for, and my writing.
 
-## Roadmap
+- **Framework:** [Next.js](https://nextjs.org/) 16 (App Router) with MDX
+- **Styling:** [Tailwind CSS](https://tailwindcss.com) v4
+- **Deployment:** [Vercel](https://vercel.com)
 
-- [x] Responsive styles~
-- [x] Dark mode
+What's planned and in progress: [`docs/roadmap.md`](docs/roadmap.md) and
+[GitHub Issues](https://github.com/Thirunavukkarasu/thiru.site/issues).
 
-## Running Locally
+## Running locally
 
-This application requires Node.js v18+.
+Requires Node.js 20.9+ and [pnpm](https://pnpm.io/).
 
 ```bash
-git clone https://github.com/thirunavukkarasu/thiru.site.git
+git clone https://github.com/Thirunavukkarasu/thiru.site.git
 cd thiru.site
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
-Create a `.env` file similar to [`.env.example`](https://github.com/thirunavukkarasu/thiru.site/blob/main/.env.example).
+Environment variables are optional; see [`.env.example`](.env.example).
 
-## Cloning / Forking
+| Command | What it does |
+|---|---|
+| `pnpm dev` | Dev server on http://localhost:3000 |
+| `pnpm build` | Production build, then generates `sitemap.xml` and `robots.txt` |
+| `pnpm start` | Serve the production build |
+| `pnpm lint` | ESLint |
 
-Please review the [license](https://github.com/thirunavukkarasu/thiru.site/blob/main/LICENSE) and remove all of my personal information (resume, blog posts, images, etc.) by running `pnpm run setup`.
+## Writing a post
 
-## Vercel CLI - Commands
+Add an `.mdx` file to `content/` with front matter:
 
-1. Use the following command to install the Vercel CLI.
+```mdx
+---
+title: "Post title"
+publishedAt: "2026-11-28"
+summary: "One line for the blog list and search results."
+image: "/blog/optional-cover.png"
+---
+```
+
+The file name becomes the URL: `content/my-post.mdx` is served at `/blog/my-post`.
+
+## Vercel
 
 ```bash
 npm i -g vercel@latest
-```
-
-2. Use the following command to login to Vercel.
-
-```bash
 vercel login
-```
-
-3. Use the following command to link the local project to the Vercel project.
-
-```bash
 vercel link
+vercel env pull .env.local
 ```
 
-4. Use the following command to pull the environment variables from the Vercel project to the local environment.
+Pushes to `main` deploy to production; every other branch gets a preview deploy.
 
-```bash
-vercel env pull .env.development.local
-```
+## Reusing this code
+
+The code is yours to learn from, but the writing, photos and personal details
+are mine. Please replace them before publishing your own copy.
