@@ -12,7 +12,7 @@ export default function NotFound() {
       <h2>Page not found</h2>
       <p>
         That page doesn&apos;t exist, or it has moved. Try the{" "}
-        <Link href="/">home page</Link> or the <Link href="/blog">blog</Link>.
+        <Link href="/">home page</Link> or the <Link href="/writing">blog</Link>.
       </p>
     </div>
   );

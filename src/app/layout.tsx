@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import Navbar from "@/components/navbar";
+import Footer from "@/components/footer";
 import { EnhancedAnalytics } from "@/components/analytics";
 import { cn } from "@/lib/utils";
 import "./globals.css";
@@ -121,6 +122,7 @@ export default function RootLayout({
         <div className="max-w-2xl mx-auto px-4 py-8">
           <Navbar />
           <main className="mt-8">{children}</main>
+          <Footer />
         </div>
         <EnhancedAnalytics />
       </body>

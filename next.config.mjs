@@ -19,6 +19,16 @@ const nextConfig = {
       },
     ],
   },
+  // Old URLs from before the Work / Writing restructure (#24).
+  async redirects() {
+    return [
+      { source: "/blog", destination: "/writing", permanent: true },
+      { source: "/blog/:path*", destination: "/writing/:path*", permanent: true },
+      { source: "/domains", destination: "/work", permanent: true },
+      { source: "/domains/:path*", destination: "/work/:path*", permanent: true },
+      { source: "/guestbook", destination: "/", permanent: true },
+    ];
+  },
 };
 
 export default withMDX()(nextConfig);

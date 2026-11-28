@@ -10,20 +10,16 @@ const navLinks = [
     href: "/",
   },
   {
-    name: "Blog",
-    href: "/blog",
+    name: "Work",
+    href: "/work",
+  },
+  {
+    name: "Writing",
+    href: "/writing",
   },
   {
     name: "About",
     href: "/about",
-  },
-  {
-    name: "Domains",
-    href: "/domains",
-  },
-  {
-    name: "Uses",
-    href: "/uses",
   },
 ];
 
@@ -39,7 +35,10 @@ export default function Navbar() {
 
         <div className="flex items-center space-x-6">
           {navLinks.map((link) => {
-            const isActive = pathName === link.href;
+            const isActive =
+              link.href === "/"
+                ? pathName === "/"
+                : pathName.startsWith(link.href);
             return (
               <Link
                 key={link.href}
